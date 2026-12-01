@@ -457,6 +457,62 @@ Good to know:
 - On Appium the direction is the way your finger moves, as with Swipe From Element.
 - In Python, `direction` defaults to `down` and `scroll_length` to `100`.
 
+### Long Press Element
+
+Presses and holds an element, such as a list row that opens a menu or a word you want to select.
+
+| Parameter | Default | What it does |
+|---|---|---|
+| `element` | Required | The element to hold. |
+| `duration` | `1000` | How long to hold, in milliseconds, from `1` to `10000`. |
+| `index` | `0` | Which match to use when several match. |
+| `aoi_x`, `aoi_y`, `aoi_width`, `aoi_height` | `0`, `0`, `100`, `100` | Area of the screen to search, in percent. |
+| `event_name` | Empty | Label for a timed event. |
+
+```csv
+Inbox,Long Press Element,${first_message}
+Inbox,Long Press Element,Draft,2000
+```
+
+```yaml
+- Long Press Element ${first_message}
+```
+
+Good to know:
+
+- Appium holds one finger on the element on Android and iOS. Playwright holds the mouse button down.
+- Desktop apps on Appium, Selenium, TVs and Playwright phone profiles (`device` or `has_touch`) don't support it. The step fails with error E0105.
+- If the element is not found, AI self-heal does not try to complete the step.
+
+### Drag Element
+
+Drags an element and drops it on another element, such as a row you move up a list or a card you move to another column. Optics finds both elements the way Press Element does, so the step keeps working when the layout changes.
+
+| Parameter | Default | What it does |
+|---|---|---|
+| `element` | Required | The element to drag. |
+| `target_element` | Required | The element to drop it on. |
+| `duration` | `1000` | How long the move takes, in milliseconds, from `1` to `10000`. |
+| `index` | `0` | Which match of `element` to use when several match. |
+| `target_index` | `0` | Which match of `target_element` to use when several match. |
+| `event_name` | Empty | Label for a timed event. |
+
+```csv
+Basket,Drag Element,${milk_row},${bread_row}
+Board,Drag Element,Fix login bug,Done,1500
+```
+
+```yaml
+- Drag Element ${milk_row} ${bread_row}
+```
+
+Good to know:
+
+- Both elements can be `${name}` elements with several values. Optics tries each combination, as for any step.
+- On Appium the finger stays down for 0.8 seconds before it moves, so Android and iOS lists pick the row up. It rests for 0.2 seconds on the target before it lifts.
+- Playwright moves the mouse in small steps, so both HTML drag and drop and pages that follow the pointer see the drag.
+- The supported platforms are the same as for Long Press Element. AI self-heal does not try to complete the step.
+
 ### Scroll Until Element Appears
 
 Scrolls again and again until an element is on screen.

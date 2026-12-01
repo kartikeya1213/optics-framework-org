@@ -258,6 +258,8 @@ These methods run a keyword. The keyword page gives what each parameter does. Py
 | `scroll(direction="down", event_name=None)` | [Scroll](/docs/reference/keywords/actions#scroll) |
 | `scroll_until_element_appears(element, direction="down", timeout="30", event_name=None)` | [Scroll Until Element Appears](/docs/reference/keywords/actions#scroll-until-element-appears) |
 | `scroll_from_element(element, direction="down", scroll_length="100", event_name=None)` | [Scroll From Element](/docs/reference/keywords/actions#scroll-from-element) |
+| `long_press_element(element, duration="1000", index="0", event_name=None)` | [Long Press Element](/docs/reference/keywords/actions#long-press-element) |
+| `drag_element(element, target_element, duration="1000", index="0", target_index="0", event_name=None)` | [Drag Element](/docs/reference/keywords/actions#drag-element) |
 | `enter_text(element, text, event_name=None)` | [Enter Text](/docs/reference/keywords/actions#enter-text) |
 | `enter_text_direct(text, event_name=None)` | [Enter Text Direct](/docs/reference/keywords/actions#enter-text-direct) |
 | `enter_text_using_keyboard(text_input, event_name=None)` | [Enter Text Using Keyboard](/docs/reference/keywords/actions#enter-text-using-keyboard) |

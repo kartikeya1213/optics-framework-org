@@ -211,7 +211,7 @@ Copy text from the message into a new rule. The screenshot and the page source i
 
 The rules run for keywords that find an element:
 
-- Press Element, Enter Text, Enter Number, Clear Element Text, Get Text, Swipe From Element and Scroll From Element.
+- Press Element, Enter Text, Enter Number, Clear Element Text, Get Text, Swipe From Element, Scroll From Element, Long Press Element and Drag Element.
 - Assert Presence, Assert Visibility, Assert Text, Is Element, Validate Element and Validate Screen. When the element is not found and a rule closes a popup, the assertion looks again with its full timeout.
 
 A popup that stops the step, such as a popup with no rule (E0206), fails Validate Screen too. Is Element with `invisible` passes only when no popup is on screen.

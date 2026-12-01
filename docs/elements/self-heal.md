@@ -113,7 +113,7 @@ Optics tells the model to choose the row whose text or id matches the target. It
 
 The model can do up to five actions to complete the step. It can use only six keywords: Press Element, Enter Text, Scroll, Swipe By Percentage, Press Keycode and Press By Percentage. Optics finds the element of each action with its usual methods. If the step is complete within five actions, the step passes. If not, the step fails with the original error.
 
-Self-heal covers the steps that find an element and do an action on it: Press Element, Enter Text, Enter Number, Clear Element Text, Get Text, Swipe From Element, Scroll From Element, and the keywords that use them (Detect And Press, Select Dropdown Option). Checks such as Assert Presence do not self-heal, so a missing element still fails a check.
+Self-heal covers the steps that find an element and do an action on it: Press Element, Enter Text, Enter Number, Clear Element Text, Get Text, Swipe From Element, Scroll From Element, and the keywords that use them (Detect And Press, Select Dropdown Option). Checks such as Assert Presence do not self-heal, so a missing element still fails a check. Long Press Element and Drag Element do not self-heal either: the model has no keyword that holds or drags, so it could only do a different action.
 
 ### How Optics points the model to the target
 

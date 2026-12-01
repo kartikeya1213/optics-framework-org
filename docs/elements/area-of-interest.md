@@ -50,7 +50,7 @@ When `save_captures` is `true`, each step that uses an area saves a screenshot w
 
 ## Keywords that accept an area
 
-`Press Element`, `Enter Text`, `Enter Number`, `Clear Element Text`, `Get Text`, `Swipe From Element` and `Scroll From Element`. Checks such as `Assert Presence` don't take an area.
+`Press Element`, `Enter Text`, `Enter Number`, `Clear Element Text`, `Get Text`, `Swipe From Element`, `Scroll From Element` and `Long Press Element`. Checks such as `Assert Presence` don't take an area.
 
 In the Python library, only `press_element` accepts area parameters.
 
